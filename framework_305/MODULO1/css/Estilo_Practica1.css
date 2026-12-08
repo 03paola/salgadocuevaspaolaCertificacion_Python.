@@ -1,0 +1,14 @@
+.padre {
+    width: 400px;/*ANCHO*/
+    height: 400px;/*ALTO*/
+    border: 2px solid blue;
+    position: relative;
+}
+.hijo {
+    width: 200px;/*ANCHO*/
+    height: 100px; /*ALTO*/
+    border:2px solid yellow;
+    left: 20px;/*de izquierda a derecha*//*bottom de*/
+    top: 20px;/*de ariiba hacia abajo*/
+    position: absolute;
+}

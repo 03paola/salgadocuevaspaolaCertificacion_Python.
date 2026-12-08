@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Posición absoluta</title>
+    <style>
+        .padre {
+            position: relative;
+            width: 400px;
+            height: 400px;
+            border: 2px solid blue;
+            background-color: #fff;
+            /* Opcional: centra el cuadro azul en la pantalla */
+            margin: 20px auto; 
+        }
+        /* Estilo base compartido para no repetir código */
+        .hijo, .hijo2, .hijo3 {
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            border: 2px dashed orange;
+            border-radius: 50%;
+        }
+        /* Círculo superior izquierdo */
+        .hijo {
+            top: 120px;
+            left: 115px;
+        }
+        /* Círculo superior derecho */
+        .hijo3 {
+            top: 120px;
+            left: 185px; /* Sin espacio entre el número y px */
+        }
+        /* Círculo inferior central */
+        .hijo2 {
+            top: 180px;
+            left: 150px; /* (400px del padre - 100px del círculo) / 2 = 150px */
+        }
+    </style>
+</head>
+<body>
+    <div class="padre">
+        <div class="hijo"></div>
+        <div class="hijo2"></div>
+        <div class="hijo3"></div>
+    </div>
+</body>
+</html>

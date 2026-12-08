@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Posición absoluta</title>
+    <style>
+        .padre {
+            position: relative;
+            width: 400px;
+            height: 400px;
+            border: 2px solid blue;
+            background-color: #fff;
+        }
+        .hijo {
+            position: absolute;
+            top: 60px;
+            left: 50px;
+            width: 200px;
+            height: 100px;
+            border: 2px dashed orange;
+            border-radius: 50%;
+            background-color: red;
+            display: grid;
+            place-items: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="padre">
+        <div class="hijo">Soy el hijo</div>
+    </div>
+</body>
+</html>
